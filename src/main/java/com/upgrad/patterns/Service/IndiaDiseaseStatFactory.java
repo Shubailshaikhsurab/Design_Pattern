@@ -21,14 +21,24 @@ public class IndiaDiseaseStatFactory {
 
     
     //create a method named GetInstance with return type as IndianDiseaseStat and parameter of type sourceType
+    public IndianDiseaseStat GetInstance(SourceType sourceType) {
     	//create a conditional statement
     	//if the sourceType is JohnHopkins
+    	if (sourceType == SourceType.JohnHopkins) {
     		//return johnHopkinsStrategy
+    		return johnHopkinsStrategy;
+    	}
     	//if the sourceType is DiseaseSh
+    	else if (sourceType == SourceType.DiseaseSh) {
     		//return diseaseShStrategy
-    
-    	//create a message for invalid disease strategy/sourceType
-    	//throw the message as an Illegal argument exception
+    		return diseaseShStrategy;
+    	} else {
+    		//create a message for invalid disease strategy/sourceType
+    		String message = String.format("Invalid disease strategy/sourceType: %s", sourceType);
+    		//throw the message as an Illegal argument exception
+    		throw new IllegalArgumentException(message);
+    	}
+    }
     
     
 }

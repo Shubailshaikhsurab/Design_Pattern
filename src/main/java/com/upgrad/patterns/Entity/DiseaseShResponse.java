@@ -20,4 +20,28 @@ public class DiseaseShResponse {
 
     @JsonProperty("todayCases")
     private Integer todayCases;
+
+    public String getCountry() {
+        return country;
+    }
+
+    public void setCountry(String country) {
+        this.country = country;
+    }
+
+    public Float getCases() {
+        return cases;
+    }
+
+    public void setCases(Float cases) {
+        this.cases = cases;
+    }
+
+    public Integer getTodayCases() {
+        return todayCases;
+    }
+
+    public void setTodayCases(Integer todayCases) {
+        this.todayCases = todayCases;
+    }
 }

@@ -18,4 +18,19 @@ public class JohnHopkinResponse {
     @JsonProperty("stats")
     private Stat stats;
 
+    public String getCountry() {
+        return country;
+    }
+
+    public void setCountry(String country) {
+        this.country = country;
+    }
+
+    public Stat getStats() {
+        return stats;
+    }
+
+    public void setStats(Stat stats) {
+        this.stats = stats;
+    }
 }

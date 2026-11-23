@@ -24,4 +24,24 @@ public class Stat {
     public Float getConfirmed() {
         return this.confirmed;
     }
+
+    public void setConfirmed(Float confirmed) {
+        this.confirmed = confirmed;
+    }
+
+    public Integer getDeaths() {
+        return deaths;
+    }
+
+    public void setDeaths(Integer deaths) {
+        this.deaths = deaths;
+    }
+
+    public Integer getRecovered() {
+        return recovered;
+    }
+
+    public void setRecovered(Integer recovered) {
+        this.recovered = recovered;
+    }
 }
